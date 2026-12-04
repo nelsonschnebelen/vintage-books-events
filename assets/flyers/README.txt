@@ -4,7 +4,7 @@ Drop the flyers into this folder with these exact filenames:
   live-music-november.jpg      (Live Music Wednesdays — Nov, weekly card)
   pau-hana.jpeg                (Pau Hana daily happy hour)
   girl-dinner.png              (Girl Dinner)
-  thanksgiving-week.jpg        (Thanksgiving Week Set Menu — featured)
+  mistletoe-express.png        (Kaimukī Mistletoe Express — featured, Dec 1 – Jan 15)
   mahjong-mistletoe.jpg        (Mahjong & Mistletoe — featured, Dec 19)
   christmas-eve.jpg            (Christmas Eve Specials — featured)
   new-years-eve.jpg            (New Year's Eve Prix Fixe — featured)

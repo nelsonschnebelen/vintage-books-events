@@ -709,6 +709,8 @@
     /* Menu flyers are tall text documents — match their ratio so nothing crops */
     .featured-flyer.menu { aspect-ratio: 707 / 1000; }
     .featured-flyer.poster { aspect-ratio: 2 / 3; }
+    .featured-flyer.ticket { aspect-ratio: 4 / 5; }
+    .featured-flyer.ticket img { object-fit: contain; background: var(--parchment-light); }
     .featured-flyer img {
       width: 100%; height: 100%;
       object-fit: cover;
@@ -1460,25 +1462,23 @@
 
       <div class="featured-grid">
 
-        <!-- THANKSGIVING WEEK SET MENU -->
+        <!-- KAIMUKĪ MISTLETOE EXPRESS -->
         <article class="featured flip">
-          <div class="featured-flyer menu">
-            <img src="assets/flyers/thanksgiving-week.jpg" alt="Thanksgiving Week Set Menu — Nov 23–29 flyer" loading="lazy">
-            <div class="featured-flyer-placeholder">Thanksgiving menu<br>coming soon</div>
+          <div class="featured-flyer ticket">
+            <img src="assets/flyers/mistletoe-express.png" alt="The Kaimukī Mistletoe Express ticket, Dec 1 – Jan 15" loading="lazy">
+            <div class="featured-flyer-placeholder">Mistletoe Express ticket<br>coming soon</div>
           </div>
           <div class="featured-body">
-            <span class="featured-stamp upcoming">★ Thanksgiving Week</span>
-            <p class="featured-date">Nov 23 &ndash; 29 &middot; closed Nov 26</p>
-            <h3 class="featured-name">Thanksgiving<br>Week<em>a prix fixe set menu · $80</em></h3>
-            <p class="featured-byline">— Thanksgiving Week Prix Fixe Menu · $80 per person —</p>
-            <p class="featured-desc">A four-part Thanksgiving-week feast, served Nov 23&ndash;29 (closed Thanksgiving Day, Nov 26).</p>
+            <span class="featured-stamp upcoming">★ Happening Now</span>
+            <p class="featured-date">December 1 &ndash; January 15</p>
+            <h3 class="featured-name">The Kaimukī Mistletoe Express<em>a neighborhood holiday journey</em></h3>
+            <p class="featured-byline">— 9 festive stops · 9 holiday drinks · $10 each —</p>
+            <p class="featured-desc">All aboard the Mistletoe Express! This holiday season, explore Kaimukī with nine festive stops and nine $10 holiday drinks. Collect a stamp at each participating venue. Discover new favorites, revisit familiar spots and celebrate the season while supporting our local businesses.</p>
             <ul class="featured-details">
-              <li><strong>Amuse</strong> Smoked salmon spoon &mdash; lemon sour crème, keiki cucumber, smoked trout roe</li>
-              <li><strong>First</strong> Roasted butternut squash soup &mdash; Burmese trail mix, crème fraîche, Kupu Farm micro arugula</li>
-              <li><strong>Entrée</strong> Roasted turkey ballotine <em>or</em> baked King Ora salmon</li>
-              <li><strong>Dessert</strong> Caramel apple cheesecake</li>
+              <li><strong>When</strong> Dec 1 &ndash; Jan 15</li>
+              <li><strong>Stops</strong> Mud Hen Water, Brew'd, Brick Fire Tavern, Koko Head Cafe, Talk, The Surfing Pig, Honey Mead, Pig &amp; The Lady, and Vintage Books</li>
+              <li><strong>Price</strong> $10 holiday drink at each stop</li>
             </ul>
-            <a href="https://www.opentable.com/booking/restref/availability?rid=1461943&amp;restref=1461943&amp;lang=en-US&amp;color=1&amp;r3uid=cfe&amp;dark=false&amp;partysize=2&amp;datetime=2026-04-30T19%3A00" class="btn btn-dark">Reserve a Table</a>
           </div>
         </article>
 
