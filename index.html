@@ -534,13 +534,11 @@
 
     .week-grid {
       display: grid;
-      grid-template-columns: repeat(2, minmax(0, 440px));
+      grid-template-columns: min(460px, 100%);
       justify-content: center;
       gap: 22px;
       margin-top: 50px;
     }
-    @media (max-width: 1000px) { .week-grid { grid-template-columns: repeat(2, 1fr); } }
-    @media (max-width: 560px)  { .week-grid { grid-template-columns: 1fr; } }
 
     .day-card {
       position: relative;
@@ -1351,11 +1349,11 @@
       <p class="hero-eyebrow">Vintage Books · Honolulu</p>
       <h1 class="hero-title">What's <em>on</em><br>This Week.</h1>
       <div class="hero-divider"><span></span><span>✦</span><span></span></div>
-      <p class="hero-tagline">Live jazz Tuesday under the lights. Singer-songwriters in the lounge Wednesday. Happy hour every day at four. Girl dinner on a Sunday. A holiday table worth gathering for &mdash; from Thanksgiving week to New Year's Eve. Every evening, a different chapter &mdash; same hidden room in Kaimuki.</p>
+      <p class="hero-tagline">Live jazz Tuesday under the lights. Singer-songwriters in the lounge Wednesday. Happy hour every day at four. Girl dinner on a Sunday. A holiday table worth gathering for &mdash; right through New Year's Eve. Every evening, a different chapter &mdash; same hidden room in Kaimuki.</p>
 
       <div class="hero-stats">
         <div class="hero-stat"><span class="hero-stat-num">2</span><span class="hero-stat-label">Recurring Nights</span></div>
-        <div class="hero-stat"><span class="hero-stat-num">7</span><span class="hero-stat-label">Featured Evenings</span></div>
+        <div class="hero-stat"><span class="hero-stat-num">5</span><span class="hero-stat-label">Featured Evenings</span></div>
         <div class="hero-stat"><span class="hero-stat-num">∞</span><span class="hero-stat-label">Stories Told</span></div>
       </div>
 
@@ -1377,45 +1375,26 @@
       <div class="section-header">
         <p class="section-eyebrow">The Standing Calendar</p>
         <h2 class="section-title">Every <em>week,</em><br>A different ritual.</h2>
-        <p class="section-sub">Two recurring nights in the back lounge &mdash; each with its own pour, plate, and pace. (Trivia is on a holiday pause.)</p>
+        <p class="section-sub">Live jazz on Tuesdays, singer-songwriters in the lounge on Wednesdays &mdash; here's who's playing in January. (Trivia is on a holiday pause.)</p>
       </div>
 
       <div class="week-grid">
 
-        <!-- TUESDAY · Tuesday Soirées -->
+        <!-- UPCOMING LIVE MUSIC · JANUARY 2027 -->
         <article class="day-card">
           <div class="day-card-media">
-            <img src="assets/flyers/tuesday-soirees-november.jpg" alt="Tuesday Soirées — Live Jazz, Tuesday Nights, November 2026" loading="lazy">
-            <span class="day-card-tag">Live Jazz</span>
-            <span class="day-card-day">Tuesdays</span>
+            <img src="assets/flyers/live-music-january.jpg" alt="Upcoming Live Music — January 2027: Jazz Night Tuesdays & Wednesday Night flyer" loading="lazy">
+            <span class="day-card-tag">January 2027</span>
+            <span class="day-card-day">Tue &amp; Wed</span>
           </div>
           <div class="day-card-body">
-            <h3 class="day-card-name">Tuesday <em>Soir&eacute;es</em></h3>
-            <p class="day-card-desc">Live jazz under the lights, every Tuesday, 8&ndash;10 PM. Cocktails, mocktails, and the room Vintage Books was built for.</p>
+            <h3 class="day-card-name">Upcoming <em>Live Music</em></h3>
+            <p class="day-card-desc">Jazz under the lights every Tuesday (8&ndash;10 PM) and singer-songwriters in the lounge every Wednesday (7&ndash;9 PM). The January lineup:</p>
             <ul class="day-card-perks">
-              <li>Live jazz, 8&ndash;10 PM</li>
-              <li>Nov 3 Paul Shimomoto &middot; Nov 10 Lucas Utley</li>
-              <li>Nov 17 Nikki D &middot; Nov 24 David Yamasaki</li>
-            </ul>
-            <a href="https://www.opentable.com/booking/restref/availability?rid=1461943&amp;restref=1461943&amp;lang=en-US&amp;color=1&amp;r3uid=cfe&amp;dark=false&amp;partysize=2&amp;datetime=2026-04-30T19%3A00" class="day-card-cta">Reserve a Table</a>
-          </div>
-        </article>
-
-        <!-- WEDNESDAY · Live Music -->
-        <article class="day-card">
-          <div class="day-card-media">
-            <img src="assets/flyers/live-music-november.jpg" alt="Upcoming Live Music — November 2026, Wednesdays 7–9 PM flyer" loading="lazy">
-            <span class="day-card-tag">Weekly</span>
-            <span class="day-card-day">Wednesdays</span>
-          </div>
-          <div class="day-card-body">
-            <h3 class="day-card-name">Live Music <em>in the Lounge</em></h3>
-            <p class="day-card-desc">7&ndash;9PM, every Wednesday. Local artists, intimate set, a velvet booth, and a cocktail you'll remember the next day.</p>
-            <ul class="day-card-perks">
-              <li>7&ndash;9 PM, every Wednesday</li>
-              <li>Nov 4 Jason Gay &amp; Brian Keith &middot; Nov 11 The Blues Bureau</li>
-              <li>Nov 18 Joby &middot; Nov 25 Jiayin</li>
-              <li>Full bar &amp; small plates &mdash; no cover</li>
+              <li>Jazz (Tue): Jan 5 Paul Shimomoto &middot; Jan 12 Lucas Utley &amp; Friends</li>
+              <li>Jan 19 Jason Gay &amp; Guest &middot; Jan 26 Josh Kaye &amp; Kelsea Armstrong</li>
+              <li>Wed: Jan 6 Danielle Parente &middot; Jan 13 The Blues Bureau</li>
+              <li>Jan 20 Johnny Tanner &middot; Jan 27 Joby</li>
             </ul>
             <a href="https://www.opentable.com/booking/restref/availability?rid=1461943&amp;restref=1461943&amp;lang=en-US&amp;color=1&amp;r3uid=cfe&amp;dark=false&amp;partysize=2&amp;datetime=2026-04-30T19%3A00" class="day-card-cta">Reserve a Table</a>
           </div>
@@ -1543,52 +1522,6 @@
               <li><strong>Entrée</strong> Pan-seared duck breast &mdash; kabocha purée, grilled asparagus, foie gras</li>
               <li><strong>Dessert</strong> Peach &amp; champagne semifreddo</li>
               <li><strong>Included</strong> Live music · glass of cava · validated parking</li>
-            </ul>
-            <a href="https://www.opentable.com/booking/restref/availability?rid=1461943&amp;restref=1461943&amp;lang=en-US&amp;color=1&amp;r3uid=cfe&amp;dark=false&amp;partysize=2&amp;datetime=2026-04-30T19%3A00" class="btn btn-dark">Reserve a Table</a>
-          </div>
-        </article>
-
-        <!-- DECEMBER · TUESDAY JAZZ NIGHTS -->
-        <article class="featured">
-          <div class="featured-flyer">
-            <img src="assets/flyers/tuesday-jazz-december.jpg" alt="Jazz Nights — December 2026, Tuesday Nights 8–10 PM flyer" loading="lazy">
-            <div class="featured-flyer-placeholder">Jazz Nights flyer<br>coming soon</div>
-          </div>
-          <div class="featured-body">
-            <span class="featured-stamp upcoming">★ Coming in December</span>
-            <p class="featured-date">Tuesdays &middot; December</p>
-            <h3 class="featured-name">Jazz<br>Nights<em>december · live jazz 8–10 pm</em></h3>
-            <p class="featured-byline">— The December Tuesday lineup —</p>
-            <p class="featured-desc">Live jazz every Tuesday through December, 8&ndash;10 PM. Cocktails, mocktails, and the room Vintage Books was built for.</p>
-            <ul class="featured-details">
-              <li><strong>Dec 1</strong> Jimmy Funai &amp; Jazugin</li>
-              <li><strong>Dec 8</strong> Closed for a private event</li>
-              <li><strong>Dec 15</strong> Mel Flannery &amp; Paka Keys</li>
-              <li><strong>Dec 22</strong> Jason Gay &amp; Special Guest</li>
-              <li><strong>Dec 29</strong> Some That Jazz</li>
-            </ul>
-            <a href="https://www.opentable.com/booking/restref/availability?rid=1461943&amp;restref=1461943&amp;lang=en-US&amp;color=1&amp;r3uid=cfe&amp;dark=false&amp;partysize=2&amp;datetime=2026-04-30T19%3A00" class="btn btn-dark">Reserve a Table</a>
-          </div>
-        </article>
-
-        <!-- DECEMBER · LIVE MUSIC -->
-        <article class="featured flip">
-          <div class="featured-flyer">
-            <img src="assets/flyers/live-music-december.jpg" alt="Live Music — December 2026, Wednesdays 7–9 PM flyer" loading="lazy">
-            <div class="featured-flyer-placeholder">Live Music flyer<br>coming soon</div>
-          </div>
-          <div class="featured-body">
-            <span class="featured-stamp upcoming">★ Coming in December</span>
-            <p class="featured-date">Wednesdays &middot; December</p>
-            <h3 class="featured-name">Live Music<br>in December<em>wednesdays · 7–9 pm</em></h3>
-            <p class="featured-byline">— The December Wednesday lineup —</p>
-            <p class="featured-desc">Local artists in the lounge every Wednesday through December, 7&ndash;9 PM. Full bar, small plates, no cover.</p>
-            <ul class="featured-details">
-              <li><strong>Dec 2</strong> Connie &amp; Christina</li>
-              <li><strong>Dec 9</strong> LoveJack</li>
-              <li><strong>Dec 16</strong> Sean Cleland</li>
-              <li><strong>Dec 23</strong> Nikki Dee</li>
-              <li><strong>Dec 30</strong> IZIK</li>
             </ul>
             <a href="https://www.opentable.com/booking/restref/availability?rid=1461943&amp;restref=1461943&amp;lang=en-US&amp;color=1&amp;r3uid=cfe&amp;dark=false&amp;partysize=2&amp;datetime=2026-04-30T19%3A00" class="btn btn-dark">Reserve a Table</a>
           </div>
